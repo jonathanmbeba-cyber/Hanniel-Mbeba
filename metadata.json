@@ -1,0 +1,6 @@
+{
+  "name": "Northbridge Industrial",
+  "description": "Precision five-axis CNC machining, cleanroom robotic assembly, and optical metrology for aerospace, medical, and energy hardware.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
